@@ -1,0 +1,8 @@
+{
+  "name": "Remix PhiloBot",
+  "description": "An AI chatbot providing instant answers on admissions, courses, and schedules for St. Philomena College, Puttur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

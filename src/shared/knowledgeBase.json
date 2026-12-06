@@ -1,0 +1,429 @@
+{
+  "institution": {
+    "name": "St. Philomena College (Autonomous), Puttur",
+    "shortName": "St. Philomena College",
+    "established": 1958,
+    "founder": "Msgr. Antony Patrao",
+    "accreditation": "Re-accredited by NAAC with 'A' Grade",
+    "affiliation": "Autonomous College under Mangalore University",
+    "isoCertification": "ISO 9001:2015 Certified Institution",
+    "website": "https://spcputtur.ac.in",
+    "address": "Philonagar, Post Box No. 203, Darbe, Puttur - 574202, Dakshina Kannada, Karnataka, India",
+    "phones": {
+      "ugOffice": "08251-230340 / +91 9901380340",
+      "pgOffice": "08251-231640 / +91 8050601640",
+      "principalOffice": "08251-236460 / +91 9449990644",
+      "mensHostel": "08251-230540"
+    },
+    "emails": {
+      "general": "info@spcputtur.ac.in",
+      "pg": "pg@spcputtur.ac.in",
+      "principal": "principal@spcputtur.ac.in"
+    }
+  },
+  "intents": [
+    {
+      "id": "courses_ug",
+      "tag": "courses_ug",
+      "category": "Academics",
+      "title": "Undergraduate (UG) Programs",
+      "patterns": [
+        "What undergraduate courses are offered at St. Philomena College?",
+        "List UG degree programs available in Puttur",
+        "Do you offer BCA BCom BBA BSc BA BSW?",
+        "Tell me about bachelor degree courses after 12th PUC",
+        "Which science and commerce combinations are offered?"
+      ],
+      "keywords": [
+        "ug",
+        "undergraduate",
+        "course",
+        "courses",
+        "degree",
+        "bachelor",
+        "ba",
+        "bsc",
+        "bcom",
+        "bba",
+        "bbm",
+        "bca",
+        "bsw",
+        "program",
+        "programs",
+        "department",
+        "departments",
+        "stream",
+        "humanities",
+        "science",
+        "commerce",
+        "computer"
+      ],
+      "response": "St. Philomena College (Autonomous), Puttur offers Undergraduate (UG) degree programs across Humanities (B.A.), Science (B.Sc.), Commerce (B.Com.), Business Administration (B.B.A.), Computer Applications (B.C.A.), and Social Work (B.S.W.), alongside skill-oriented diploma and value-added certificate courses.",
+      "highlights": [
+        "B.A. (Humanities & Languages)",
+        "B.Sc. (Physical, Mathematical & Life Sciences)",
+        "B.Com., B.B.A., B.C.A. & B.S.W.",
+        "Autonomous curriculum under Mangalore University"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "UG Programs on spcputtur.ac.in"
+    },
+    {
+      "id": "courses_pg",
+      "tag": "courses_pg",
+      "category": "Academics",
+      "title": "Postgraduate (PG) Programs",
+      "patterns": [
+        "What postgraduate courses are offered?",
+        "Tell me about PG programs like MCA MSc MCom MSW",
+        "Does St. Philomena College have MSc Physics or Mathematics?",
+        "Master degree programs available in Puttur",
+        "Information about MCA admission and PG center"
+      ],
+      "keywords": [
+        "pg",
+        "postgraduate",
+        "master",
+        "masters",
+        "msc",
+        "mcom",
+        "msw",
+        "mca",
+        "ma",
+        "physics",
+        "mathematics",
+        "social",
+        "work",
+        "pgcet"
+      ],
+      "response": "The Postgraduate Centre at St. Philomena College (Autonomous), Puttur offers M.Sc. in Physics, M.Sc. in Mathematics, M.Com. (Master of Commerce), M.S.W. (Master of Social Work), and M.C.A. (Master of Computer Applications).",
+      "highlights": [
+        "M.Sc. Physics & M.Sc. Mathematics",
+        "M.Com. (Master of Commerce)",
+        "M.S.W. (Master of Social Work)",
+        "M.C.A. (Master of Computer Applications)"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "PG Centre on spcputtur.ac.in"
+    },
+    {
+      "id": "admissions",
+      "tag": "admissions",
+      "category": "Admissions",
+      "title": "Admission Process & Eligibility",
+      "patterns": [
+        "How do I apply for admission at St. Philomena College?",
+        "What is the eligibility criteria for UG and PG courses?",
+        "When do admissions open and what documents are required?",
+        "Is entrance exam required for MCA or BCA?",
+        "Admission procedure and online application portal"
+      ],
+      "keywords": [
+        "admission",
+        "admissions",
+        "apply",
+        "application",
+        "eligibility",
+        "eligible",
+        "enroll",
+        "enrollment",
+        "puc",
+        "12th",
+        "documents",
+        "transfer",
+        "certificate",
+        "marks",
+        "pgcet",
+        "seat",
+        "registration"
+      ],
+      "response": "For UG programs, candidates must have passed 2nd PUC / Class 12 or equivalent from a recognized board. For PG programs, a relevant Bachelor's degree from a recognized university is required (with Karnataka PGCET / applicable entrance norms for M.C.A.). Applications can be submitted via the official portal spcputtur.ac.in or directly at the campus admission office in Darbe, Puttur.",
+      "highlights": [
+        "UG Eligibility: Pass in 2nd PUC / 10+2 equivalent",
+        "PG Eligibility: Recognized Bachelor's degree in relevant discipline",
+        "Apply online at spcputtur.ac.in or Darbe campus office",
+        "Bring marks cards, TC, study & migration certificates for verification"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "Admissions Portal — spcputtur.ac.in"
+    },
+    {
+      "id": "fees_structure",
+      "tag": "fees_structure",
+      "category": "Fees & Finance",
+      "title": "Fee Structure & Payment Guidelines",
+      "patterns": [
+        "What is the fee structure for BCA BCom BSc and MSc?",
+        "How much are the annual tuition fees?",
+        "Difference between aided and self-financed course fees",
+        "What are the hostel and examination fees?",
+        "How can students pay college fees?"
+      ],
+      "keywords": [
+        "fee",
+        "fees",
+        "tuition",
+        "cost",
+        "amount",
+        "payment",
+        "aided",
+        "unaided",
+        "self",
+        "financed",
+        "installment",
+        "rupees",
+        "structure",
+        "charges"
+      ],
+      "response": "Fees at St. Philomena College vary by stream and program category. Government-aided UG courses follow Karnataka state-mandated fee norms, while self-financed UG programs (such as B.C.A., B.B.A., and specialized streams) and PG programs (such as M.Sc., M.Com., M.S.W., and M.C.A.) carry program-specific annual tuition and autonomous examination fees. Hostel fees are billed separately. Contact the UG Office (08251-230340) or PG Office (08251-231640) for the current academic year's official fee schedule.",
+      "highlights": [
+        "Aided UG streams follow Karnataka Government fee norms",
+        "Self-financed UG & PG programs follow institutional annual fee schedules",
+        "Separate autonomous examination & hostel fee components",
+        "Verified fee brochures issued by UG/PG offices & spcputtur.ac.in"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "Fee Information on spcputtur.ac.in"
+    },
+    {
+      "id": "academic_schedule",
+      "tag": "academic_schedule",
+      "category": "Schedules",
+      "title": "Academic Calendar, Semesters & Exams",
+      "patterns": [
+        "What is the academic schedule and semester calendar?",
+        "When do odd and even semesters start?",
+        "Tell me about autonomous exam timetable and internal assessments",
+        "What are the college class timings and attendance rules?",
+        "Where can I find the exam results and calendar of events?"
+      ],
+      "keywords": [
+        "schedule",
+        "schedules",
+        "calendar",
+        "semester",
+        "semesters",
+        "exam",
+        "exams",
+        "examination",
+        "timetable",
+        "timing",
+        "timings",
+        "internal",
+        "assessment",
+        "cia",
+        "attendance",
+        "holidays",
+        "results",
+        "registrar"
+      ],
+      "response": "As an Autonomous institution under Mangalore University, St. Philomena College operates a structured semester system with Odd Semesters typically spanning July–November and Even Semesters spanning January–May. Evaluation combines Continuous Internal Assessment (CIA) with Autonomous End-Semester Examinations administered by the Office of the Registrar (Evaluation). Official calendars, timetables, and notifications are published on spcputtur.ac.in.",
+      "highlights": [
+        "Semester-based Autonomous curriculum (Odd & Even terms)",
+        "Continuous Internal Assessment (CIA) + End-Semester Exams",
+        "Minimum attendance requirements enforced per university norms",
+        "Official calendar & exam circulars published on spcputtur.ac.in"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "Academic Calendar & Registrar — spcputtur.ac.in"
+    },
+    {
+      "id": "hostel_facilities",
+      "tag": "hostel_facilities",
+      "category": "Campus Life",
+      "title": "Hostel Accommodation & Campus Residence",
+      "patterns": [
+        "Does St. Philomena College have hostel facilities?",
+        "Tell me about boys hostel and girls hostel in Puttur",
+        "How to apply for men's hostel accommodation?",
+        "What is the hostel phone number and mess facility?",
+        "Campus residence for outstation students"
+      ],
+      "keywords": [
+        "hostel",
+        "hostels",
+        "accommodation",
+        "stay",
+        "boarding",
+        "lodging",
+        "mess",
+        "room",
+        "rooms",
+        "boys",
+        "mens",
+        "girls",
+        "womens",
+        "residence",
+        "outstation"
+      ],
+      "response": "St. Philomena College provides on-campus residence options including the historic St. Philomena College Men's Hostel (established in 1959), offering boarding, mess facilities, and a disciplined study atmosphere for outstation students. For Men's Hostel enquiries call 08251-230540, and for women's hostel guidance contact the main college office at 08251-230340.",
+      "highlights": [
+        "St. Philomena College Men's Hostel (Est. 1959)",
+        "On-campus boarding, dining mess & quiet study hours",
+        "Men's Hostel Direct Phone: 08251-230540",
+        "Accommodation guidance available via campus admission office"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "Hostel Details on spcputtur.ac.in"
+    },
+    {
+      "id": "scholarships_aid",
+      "tag": "scholarships_aid",
+      "category": "Fees & Finance",
+      "title": "Scholarships & Financial Assistance",
+      "patterns": [
+        "Are scholarships available for students?",
+        "Tell me about SSP and NSP government scholarships",
+        "Fee concession or merit scholarship options",
+        "Financial aid for deserving or minority students"
+      ],
+      "keywords": [
+        "scholarship",
+        "scholarships",
+        "ssp",
+        "nsp",
+        "concession",
+        "merit",
+        "aid",
+        "financial",
+        "minority",
+        "sc",
+        "st",
+        "obc",
+        "vidyasiri",
+        "waiver"
+      ],
+      "response": "Eligible students at St. Philomena College can apply for Karnataka State Scholarship Portal (SSP), National Scholarship Portal (NSP), Post-Matric scholarships for SC/ST/OBC/Minority students, and institutional merit or endowment scholarships facilitated through the college scholarship desk.",
+      "highlights": [
+        "Karnataka SSP & National NSP scholarship facilitation",
+        "SC/ST, OBC, and Minority post-matric fee support",
+        "Institutional endowment & academic merit awards",
+        "Dedicated scholarship verification counter at campus office"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "Scholarships on spcputtur.ac.in"
+    },
+    {
+      "id": "campus_facilities",
+      "tag": "campus_facilities",
+      "category": "Campus Life",
+      "title": "Library, Laboratories, Sports & Placements",
+      "patterns": [
+        "What facilities are available on campus?",
+        "Tell me about the library computer labs and placement cell",
+        "Are there NCC NSS sports and student clubs?",
+        "Campus placements and career guidance at St. Philomena College"
+      ],
+      "keywords": [
+        "facility",
+        "facilities",
+        "library",
+        "lab",
+        "labs",
+        "laboratory",
+        "sports",
+        "gym",
+        "auditorium",
+        "placement",
+        "placements",
+        "career",
+        "job",
+        "ncc",
+        "nss",
+        "club",
+        "clubs",
+        "wifi",
+        "campus"
+      ],
+      "response": "The Philonagar campus in Darbe, Puttur features a well-stocked Central Library with digital resources, dedicated Science and Computer Science laboratories, auditorium and seminar halls, sports grounds, active NCC, NSS, and Youth Red Cross units, and a Placement & Career Guidance Cell conducting campus recruitment drives and soft-skills training.",
+      "highlights": [
+        "Central Library with print & digital academic archives",
+        "Modern Science, Electronics & Computer Applications labs",
+        "Placement & Career Guidance Cell for final-year students",
+        "Active NCC, NSS, Sports & Cultural associations"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "Campus & Placements — spcputtur.ac.in"
+    },
+    {
+      "id": "about_college",
+      "tag": "about_college",
+      "category": "Institution",
+      "title": "Heritage, NAAC Accreditation & Autonomous Status",
+      "patterns": [
+        "Tell me about St. Philomena College Puttur",
+        "When was the college established and who founded it?",
+        "What is the NAAC grade and university affiliation?",
+        "Is St. Philomena College Puttur autonomous?"
+      ],
+      "keywords": [
+        "about",
+        "history",
+        "established",
+        "founded",
+        "founder",
+        "naac",
+        "grade",
+        "accreditation",
+        "accredited",
+        "autonomous",
+        "mangalore",
+        "university",
+        "iso",
+        "heritage",
+        "philomena",
+        "patrao"
+      ],
+      "response": "St. Philomena College (Autonomous), Puttur was founded in 1958 by Msgr. Antony Patrao to provide quality higher education in Dakshina Kannada, Karnataka. It is an Autonomous college under Mangalore University, re-accredited by NAAC with an 'A' Grade, and an ISO 9001:2015 certified institution located at Philonagar, Darbe, Puttur.",
+      "highlights": [
+        "Established in 1958 by Msgr. Antony Patrao",
+        "Autonomous status under Mangalore University",
+        "Re-accredited by NAAC with 'A' Grade",
+        "ISO 9001:2015 Certified campus at Darbe, Puttur"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "About St. Philomena College — spcputtur.ac.in"
+    },
+    {
+      "id": "contact_office",
+      "tag": "contact_office",
+      "category": "Contact",
+      "title": "Campus Address, Office Numbers & Emails",
+      "patterns": [
+        "What is the contact number and email of St. Philomena College Puttur?",
+        "Where is the college located in Puttur Karnataka?",
+        "Give me the UG office and PG office phone numbers",
+        "How can I reach the principal or admission desk?",
+        "Official website and postal address"
+      ],
+      "keywords": [
+        "contact",
+        "phone",
+        "number",
+        "call",
+        "email",
+        "mail",
+        "address",
+        "location",
+        "where",
+        "darbe",
+        "philonagar",
+        "puttur",
+        "office",
+        "principal",
+        "website",
+        "reach",
+        "pin"
+      ],
+      "response": "St. Philomena College is located at Philonagar, Post Box No. 203, Darbe, Puttur - 574202, Dakshina Kannada, Karnataka. UG Office: 08251-230340 / +91 9901380340; PG Office: 08251-231640 / +91 8050601640; Principal's Office: 08251-236460 / +91 9449990644. Emails: info@spcputtur.ac.in (General), pg@spcputtur.ac.in (PG), principal@spcputtur.ac.in. Official Website: https://spcputtur.ac.in.",
+      "highlights": [
+        "Philonagar, Darbe, Puttur - 574202, Karnataka",
+        "UG Office: 08251-230340 / +91 9901380340",
+        "PG Office: 08251-231640 / +91 8050601640",
+        "Email: info@spcputtur.ac.in · Web: spcputtur.ac.in"
+      ],
+      "officialUrl": "https://spcputtur.ac.in",
+      "officialLabel": "Contact Directory — spcputtur.ac.in"
+    }
+  ]
+}
